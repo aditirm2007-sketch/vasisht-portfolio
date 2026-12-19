@@ -8,8 +8,8 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "Vasisht DB — Design Portfolio",
-  description: "Selected design & development work.",
+  title: "Vasisht Bhat — Software Engineer",
+  description: "Selected engineering & development work.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -3,23 +3,57 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import ArrowUpRight from "@/components/ArrowUpRight";
 
-// TODO(Vasisht): adjust these to your real skills.
-const skills = [
+const stats = [
+  { value: "3", label: "Companies worked at" },
+  { value: "3", label: "AI agents & tools built" },
+  { value: "2+", label: "Years of experience" },
+];
+
+const experience = [
   {
-    heading: "Design",
-    items: ["Figma", "Design Systems", "Prototyping"],
+    role: "Software Engineer",
+    company: "August Innovate",
+    period: "May 2026 — Present",
+    summary:
+      "Building an AI-driven accounts payable and receivable automation platform — document intake, LLM-based extraction, three-way match, configurable approval chains, and bi-directional ERP sync with SAP, ERPNext and Tally.",
   },
   {
-    heading: "Frontend",
-    items: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    role: "Software Engineer — Automation & Developer Productivity",
+    company: "Cisco Systems, Splunk AppDynamics",
+    period: "Apr 2025 — May 2026",
+    summary:
+      "Built a Playwright (Java) UI automation framework for the AppDynamics observability platform, including an AI-driven self-healing locator framework and CI/CD-integrated test infrastructure.",
+  },
+  {
+    role: "Software Engineer Intern",
+    company: "Langoor Digital (Unilever Projects)",
+    period: "Oct 2024 — Apr 2025",
+    summary:
+      "Built and maintained features for Knorr using Next.js, article pages for What's for Dinner using AEM, and the Dove website using plain HTML and JavaScript.",
   },
 ];
 
-// TODO(Vasisht): adjust these to your real numbers.
-const stats = [
-  { value: "1", label: "Company shipped end-to-end" },
-  { value: "2", label: "Projects designed & built" },
-  { value: "1", label: "Person doing design + code" },
+const skills = [
+  {
+    heading: "Languages",
+    items: ["JavaScript", "TypeScript", "Python", "Java", "SQL"],
+  },
+  {
+    heading: "Frameworks & Libraries",
+    items: ["React", "Next.js", "Node.js", "FastAPI", "Redux Toolkit", "LangChain", "LangGraph", "OpenAI SDK"],
+  },
+  {
+    heading: "AI & LLM",
+    items: ["RAG", "Tool Calling", "Context Engineering", "LLM-as-a-Judge", "Guardrails"],
+  },
+  {
+    heading: "Backend & Infrastructure",
+    items: ["Kafka", "Celery", "Redis", "MongoDB", "WebSockets", "Docker"],
+  },
+  {
+    heading: "Tools",
+    items: ["Git/GitHub", "Postman", "Figma", "Jira", "Playwright", "Selenium", "n8n"],
+  },
 ];
 
 export default function About() {
@@ -34,18 +68,18 @@ export default function About() {
             <span className="text-xs font-mono uppercase tracking-widest">About</span>
           </div>
           <h1 className="mt-4 text-3xl sm:text-5xl font-semibold tracking-tight leading-tight">
-            I design interfaces, then build them myself.
+            I build backend systems, then ship them end to end.
           </h1>
           <p className="mt-6 text-black/60 leading-relaxed">
-            I&apos;m Vasisht — a freelance web designer and developer based in Bengaluru. I work end to
-            end on a site: research, wireframes and a visual system first, then the frontend build that
-            actually ships it. ALUFAB is a real company I&apos;ve designed and built a digital presence
-            for, from the public-facing site down to the internal tools their team uses every day.
+            I&apos;m Vasisht — a software engineer based in Bengaluru, currently building an AI-driven
+            accounts payable and receivable automation platform at August Innovate: document intake, LLM
+            extraction against registered schemas, validation, and ERP sync with SAP, ERPNext and Tally.
           </p>
           <p className="mt-4 text-black/60 leading-relaxed">
-            I like projects where the design decision and the engineering constraint are the same
-            conversation — where knowing how something will be built changes how it should look, and vice
-            versa.
+            Before that I worked on automation and developer productivity at Cisco&apos;s Splunk AppDynamics,
+            and started out building frontend features for Unilever brands at Langoor Digital. ALUFAB is a
+            freelance web project I&apos;ve designed and built end to end, from the public-facing site down
+            to the internal tools their team uses every day.
           </p>
         </section>
 
@@ -56,6 +90,22 @@ export default function About() {
               <p className="mt-1 text-xs text-black/50 leading-snug">{s.label}</p>
             </div>
           ))}
+        </section>
+
+        <section className="mb-20">
+          <h2 className="text-xs font-mono uppercase tracking-widest text-black/40 mb-6">Experience</h2>
+          <div className="flex flex-col gap-8">
+            {experience.map((job) => (
+              <div key={job.company} className="grid grid-cols-1 sm:grid-cols-[1fr_2fr] gap-2 sm:gap-8">
+                <div>
+                  <p className="font-serif text-lg font-bold">{job.role}</p>
+                  <p className="text-sm text-black/50">{job.company}</p>
+                  <p className="text-xs text-black/40 mt-1">{job.period}</p>
+                </div>
+                <p className="text-sm text-black/70 leading-relaxed">{job.summary}</p>
+              </div>
+            ))}
+          </div>
         </section>
 
         <section className="mb-20">

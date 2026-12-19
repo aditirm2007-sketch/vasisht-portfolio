@@ -17,17 +17,26 @@ export default function Contact() {
             Let&apos;s talk.
           </h1>
           <p className="mt-6 text-black/60 leading-relaxed">
-            Have a product that needs designing, building, or both? I&apos;m currently open to new
-            projects — whether that&apos;s a single screen or the whole thing, end to end.
+            Have something that needs building, or just want to talk engineering? Reach out by email or
+            phone.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
-              href="mailto:vasisht@example.com"
+              href="mailto:vasishtadbhat@gmail.com"
               className="group inline-flex items-center gap-3 bg-black text-white rounded-full pl-6 pr-2 py-2 text-sm font-medium hover:bg-black/80 transition-colors"
             >
-              vasisht@example.com
+              vasishtadbhat@gmail.com
               <span className="h-8 w-8 rounded-full bg-white text-black flex items-center justify-center group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">
+                <ArrowUpRight />
+              </span>
+            </a>
+            <a
+              href="tel:+916361938904"
+              className="group inline-flex items-center gap-3 border border-black/15 rounded-full pl-6 pr-2 py-2 text-sm font-medium hover:bg-black/5 transition-colors"
+            >
+              +91 63619 38904
+              <span className="h-8 w-8 rounded-full bg-black text-white flex items-center justify-center group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">
                 <ArrowUpRight />
               </span>
             </a>
@@ -40,7 +49,7 @@ export default function Contact() {
             </div>
             <div>
               <p className="text-xs font-mono uppercase tracking-widest text-black/40 mb-2">Availability</p>
-              <p className="text-sm text-black/70">Open to new projects</p>
+              <p className="text-sm text-black/70">Open to freelance & collaborations</p>
             </div>
           </div>
         </section>

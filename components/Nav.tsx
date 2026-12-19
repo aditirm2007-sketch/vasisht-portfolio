@@ -41,12 +41,12 @@ export default function Nav() {
       </nav>
 
       <div className="justify-self-end flex items-center gap-2 rounded-full border border-black/15 pl-5 pr-2 py-2">
-        <a href="mailto:vasisht@example.com" className="text-sm font-medium leading-none">
-          vasisht@example.com
+        <a href="mailto:vasishtadbhat@gmail.com" className="text-sm font-medium leading-none">
+          vasishtadbhat@gmail.com
         </a>
         <button
           type="button"
-          onClick={() => navigator.clipboard?.writeText("vasisht@example.com")}
+          onClick={() => navigator.clipboard?.writeText("vasishtadbhat@gmail.com")}
           className="rounded-full bg-black text-white text-xs font-semibold px-4 py-2 leading-none hover:bg-black/80 transition-colors"
         >
           Copy
