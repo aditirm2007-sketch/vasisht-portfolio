@@ -8,7 +8,7 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "Vasisht Bhat — Software Engineer",
+  title: "Vasisht Bhat — AI Engineer",
   description: "Selected engineering & development work.",
 };
 

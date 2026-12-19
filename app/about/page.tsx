@@ -11,7 +11,7 @@ const stats = [
 
 const experience = [
   {
-    role: "Software Engineer",
+    role: "AI Engineer",
     company: "August Innovate",
     period: "May 2026 — Present",
     summary:
@@ -71,7 +71,7 @@ export default function About() {
             I build backend systems, then ship them end to end.
           </h1>
           <p className="mt-6 text-black/60 leading-relaxed">
-            I&apos;m Vasisht — a software engineer based in Bengaluru, currently building an AI-driven
+            I&apos;m Vasisht — an AI engineer based in Bengaluru, currently building an AI-driven
             accounts payable and receivable automation platform at August Innovate: document intake, LLM
             extraction against registered schemas, validation, and ERP sync with SAP, ERPNext and Tally.
           </p>

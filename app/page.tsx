@@ -17,7 +17,7 @@ export default function Home() {
               <span className="text-black/40">and ship what&rsquo;s next.</span>
             </h1>
             <p className="mt-1.5 text-xs sm:text-sm font-mono uppercase tracking-widest text-black/60">
-              Vasisht Bhat — Software Engineer
+              Vasisht Bhat — AI Engineer
             </p>
           </div>
 
