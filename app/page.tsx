@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
@@ -22,11 +23,43 @@ export default function Home() {
           </div>
 
           <div className="flex-1 min-h-0 flex items-center justify-center pt-[clamp(4px,1vh,10px)] pb-[clamp(16px,4vh,32px)]">
-            <div className="relative h-full aspect-[1129/999] flex items-center justify-center">
-              {/* TODO(Vasisht): swap this placeholder for a real portrait image. */}
-              <span className="font-serif text-[14rem] sm:text-[18rem] font-bold leading-none text-black/5 select-none">
-                VB
-              </span>
+            <div className="relative h-full aspect-[1086/908]">
+              <Image
+                src="/portrait.png"
+                alt="Vasisht DB"
+                fill
+                priority
+                className="object-contain grayscale"
+                style={{
+                  maskImage: "linear-gradient(to bottom, black 0%, black 80%, transparent 90%)",
+                  WebkitMaskImage: "linear-gradient(to bottom, black 0%, black 80%, transparent 90%)",
+                }}
+              />
+              <Image
+                src="/portrait.png"
+                alt=""
+                aria-hidden
+                fill
+                className="object-contain grayscale pointer-events-none"
+                style={{
+                  filter: "blur(4px)",
+                  maskImage: "linear-gradient(to bottom, transparent 76%, black 86%, black 94%, transparent 100%)",
+                  WebkitMaskImage:
+                    "linear-gradient(to bottom, transparent 76%, black 86%, black 94%, transparent 100%)",
+                }}
+              />
+              <Image
+                src="/portrait.png"
+                alt=""
+                aria-hidden
+                fill
+                className="object-contain grayscale pointer-events-none"
+                style={{
+                  filter: "blur(12px)",
+                  maskImage: "linear-gradient(to bottom, transparent 90%, black 97%, transparent 100%)",
+                  WebkitMaskImage: "linear-gradient(to bottom, transparent 90%, black 97%, transparent 100%)",
+                }}
+              />
 
               <Link
                 href="/work"
